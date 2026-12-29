@@ -1,0 +1,1 @@
+{"name":"du-campus-arena","private":true,"scripts":{"lan":"node lan.mjs"},"dependencies":{"ws":"8.23.4"}}
