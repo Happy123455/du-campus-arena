@@ -1,6 +1,6 @@
 # DU Campus Arena
 
-[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=3) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
+[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=4) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
 
 ## Play with friends
 
