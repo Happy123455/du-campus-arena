@@ -1,6 +1,6 @@
 # DU Campus Arena
 
-[Play in a browser](https://happy123455.github.io/du-campus-arena/play/) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
+[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=3) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
 
 ## Play with friends
 
@@ -8,7 +8,7 @@ Select **Play with friends → Create a room**. Share the QR displayed in the ro
 
 * Co-op pits the squad against three waves of flying sentries.
 * Teams and Free for all end at ten tags. Players return after three seconds.
-* A room supports up to eight browsers. Online play uses PeerJS for discovery and direct WebRTC connections. Some networks block direct connections. The host decides hits and scores. Rooms are intended for friends and trust player movement.
+* A room supports up to eight browsers. Online play uses the Cloudflare [room server](relay/README.md). The QR includes the room code. No Mac launcher or USB is needed. The host decides hits and scores. Rooms are intended for friends and trust player movement.
 
 ## Same Wi-Fi without internet
 
