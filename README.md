@@ -1,6 +1,6 @@
 # DU Campus Arena
 
-[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=4) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
+[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=5) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
 
 ## Play with friends
 
@@ -29,3 +29,6 @@ On touch screens, move or steer and accelerate with the left stick. Swipe on ope
 On desktop, use WASD and mouse, Shift to sprint, V to slide, C for camera, 1–3 for weapons, 4–7 for travel, E/Q to rise or dive in flight, B to brake, R to reload, I for invites, M for map, P to pause locally. The online match stays live.
 
 The files here exclude the survey viewer, phone measurements, TP documents and satellite layers. Textures and sky from Poly Haven. Library credits are embedded in the page.
+
+Online matches compare the cloud and direct connection. Direct appears beside the ping when the direct path wins. Direct connections can reveal network addresses to other players. Share invitations only with trusted friends.
+Hold forward and drag the scene to steer. Diagonal input adjusts your line through a turn. Pull back to reverse. Tap a weapon slot with a free finger while moving.
