@@ -16,7 +16,9 @@ Install Node and run `npm ci` once with an internet connection. Use `npm run lan
 
 ## Controls
 
-On touch screens, move or steer and accelerate with the left stick. Use the right stick to aim. Double-tap and hold it to fire or drag the fire button. Change weapons on the right, travel modes on the left and view with 1P/3P. The round radar opens the map.
+Tap the fullscreen icon on the mission screen or in Pause. On desktop press L. J swings the sword, G throws a bomb and T fires the flamethrower.
+
+On touch screens, move or steer and accelerate with the left stick. Swipe on open space to look and aim. Hold forward and drag to steer on foot. Hold the fire button and drag to shoot while aiming. Use Sword at close range, Bomb to throw and hold Fuel to use the flamethrower. Collect purple bombs and orange fuel. Change weapons on the right, travel modes on the left and view with 1P/3P. The round radar opens the map.
 
 On desktop, use WASD and mouse, Shift to sprint, V to slide, C for camera, 1–3 for weapons, 4–7 for travel, E/Q to rise or dive in flight, B to brake, R to reload, I for invites, M for map, P to pause locally. The online match stays live.
 
