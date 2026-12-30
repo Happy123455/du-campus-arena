@@ -1,6 +1,6 @@
 # DU Campus Arena
 
-[Play in a browser](https://happy123455.github.io/du-campus-arena/) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
+[Play in a browser](https://happy123455.github.io/du-campus-arena/play/) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
 
 ## Play with friends
 
@@ -13,6 +13,12 @@ Select **Play with friends → Create a room**. Share the QR displayed in the ro
 ## Same Wi-Fi without internet
 
 Install Node and run `npm ci` once with an internet connection. Use `npm run lan` to host the included page and local relay. Open the printed Wi-Fi address on the host, create a room and scan that room QR on the other phones. Only use trusted Wi-Fi because this local mode uses HTTP. Stop with Control+C.
+
+## Online relay on Mac
+
+If direct connections time out, run `npm ci` once and then `node online.mjs` in the repository. Chrome opens a room after a temporary localhost.run tunnel passes a WebSocket check. Share the full QR or link. Keep Chrome and Terminal open. Stop hosting with Control+C.
+
+This sends player aliases and game traffic through a third-party relay. Only the guest socket is forwarded. The free address can expire and latency may be high. For friends on the same network, use the Wi-Fi server above.
 
 ## Controls
 
