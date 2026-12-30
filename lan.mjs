@@ -1,5 +1,7 @@
 // Optional private Wi-Fi host. Serve one standalone game HTML file.
 // No request can select a local filename or browse the project directory.
+import {delivery} from './delivery.mjs';
+import {gzipSync} from 'node:zlib';
 import {createServer} from 'node:http';
 import {networkInterfaces} from 'node:os';
 import {readFileSync} from 'node:fs';
@@ -8,8 +10,14 @@ import {WebSocketServer,WebSocket} from 'ws';
 
 export function lanServer(page){
  const rooms=new Map();
+ const raw=page(),{page:html,files}=raw.length>1024*1024?delivery(raw):{page:raw,files:new Map()},compressed=gzipSync(html,{level:4}),revision=Date.now().toString(36);
  const server=createServer((req,res)=>{
   const [path,query]=req.url.split('?'),q=new URLSearchParams(query);
+  const part=files.get(path.slice(1));
+  if(part&&['GET','HEAD'].includes(req.method)){
+   res.writeHead(200,{'Content-Type':'application/octet-stream','Content-Length':part.length,'Cache-Control':'private, max-age=31536000, immutable','X-Content-Type-Options':'nosniff'});
+   res.end(req.method==='HEAD'?undefined:part);return
+  }
   if(!['/','/index.html','/DU-Campus-Arena.html'].includes(path)||!['GET','HEAD'].includes(req.method)){
    res.writeHead(404);res.end();return
   }
@@ -18,14 +26,19 @@ export function lanServer(page){
    res.writeHead(302,{Location:'/?lan=1'+(/^[A-HJ-NP-Z2-9]{6}$/.test(code)?'#join='+code:'')});
    res.end();return
   }
-  const content=page();
+  const gzip=/\bgzip\b/.test(req.headers['accept-encoding']||'');
+  const content=gzip?compressed:html;
+  const tag='"'+revision+(gzip?'g':'r')+'"';
+  res.setHeader('Vary','Accept-Encoding');res.setHeader('ETag',tag);
+  if(req.headers['if-none-match']===tag){res.writeHead(304);res.end();return}
+  if(gzip)res.setHeader('Content-Encoding','gzip');
   res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Content-Length':content.length,
-   'X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Cache-Control':'no-store'});
+   'X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Cache-Control':'private, no-cache'});
   res.end(req.method==='GET'?content:undefined)
  });
  const hub=new WebSocketServer({noServer:true,maxPayload:128*1024,perMessageDeflate:false});
  const send=(s,data)=>{
-  if(s?.readyState===WebSocket.OPEN&&s.bufferedAmount<512*1024)s.send(JSON.stringify(data))
+  if(s?.readyState===WebSocket.OPEN&&s.bufferedAmount<(data.packet?.k==='data'&&['s','m'].includes(data.packet.data?.[0])?8192:512*1024))s.send(JSON.stringify(data))
  };
  server.on('upgrade',(req,socket,head)=>{
   if(req.headers.origin!=='http://'+req.headers.host||!req.url?.startsWith('/du-room?')){
@@ -46,7 +59,7 @@ export function lanServer(page){
    else if(room.guests.size>=7){ws.close(4403);return}
    const id=host?'h':'g'+(++room.serial);
    if(!host)room.guests.set(id,ws);
-   ws.alive=true;ws.on('pong',()=>ws.alive=true);
+   socket.setNoDelay(true);ws.alive=true;ws.on('pong',()=>ws.alive=true);
    ws.on('message',(frame,binary)=>{
     if(binary)return;
     let msg;
@@ -86,6 +99,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  if(address!=='127.0.0.1'&&!addresses.includes(address))throw Error('Choose a private IPv4 address on this computer.');
  const server=lanServer(()=>html);
  server.listen(Number(process.env.DU_LAN_PORT||8181),address,()=>{
+  if(process.env.DU_OPEN_ROOM==="1"&&process.platform==="darwin")import("node:child_process").then(({execFile})=>execFile("open",["-a","Google Chrome","http://"+address+":"+server.address().port+"/?lan=1#host"]));
   console.log('Open this address on the same Wi-Fi network');
   console.log('http://'+address+':'+server.address().port+'/?lan=1');
   if(addresses.length>1)console.log('To use another interface, set DU_LAN_HOST to one of '+addresses.join(', '));
