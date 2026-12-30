@@ -1,6 +1,6 @@
 # DU Campus Arena
 
-[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=5) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
+[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=6) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
 
 ## Play with friends
 
@@ -32,3 +32,5 @@ The files here exclude the survey viewer, phone measurements, TP documents and s
 
 Online matches compare the cloud and direct connection. Direct appears beside the ping when the direct path wins. Direct connections can reveal network addresses to other players. Share invitations only with trusted friends.
 Hold forward and drag the scene to steer. Diagonal input adjusts your line through a turn. Pull back to reverse. Tap a weapon slot with a free finger while moving.
+
+Touch the game once on mobile Chrome to enter fullscreen. Exit with the system Back gesture. Direct connections send time-sensitive movement separately from reliable game events.
