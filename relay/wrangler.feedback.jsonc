@@ -1,0 +1,11 @@
+{
+ "name":"du-control-feedback",
+ "main":"feedback.mjs",
+ "compatibility_date":"2026-01-01",
+ "workers_dev":true,
+ "preview_urls":false,
+ "observability":{"enabled":false},
+ "ratelimits":[{"name":"SUBMISSIONS","namespace_id":"91335","simple":{"limit":12,"period":60}}],
+ "durable_objects":{"bindings":[{"name":"PROFILES","class_name":"ControlProfiles"}]},
+ "migrations":[{"tag":"v1","new_sqlite_classes":["ControlProfiles"]}]
+}

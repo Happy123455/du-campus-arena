@@ -1,6 +1,6 @@
 # DU Campus Arena
 
-[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=6) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
+[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=8) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
 
 ## Play with friends
 
@@ -34,3 +34,11 @@ Online matches compare the cloud and direct connection. Direct appears beside th
 Hold forward and drag the scene to steer. Diagonal input adjusts your line through a turn. Pull back to reverse. Tap a weapon slot with a free finger while moving.
 
 Touch the game once on mobile Chrome to enter fullscreen. Exit with the system Back gesture. Direct connections send time-sensitive movement separately from reliable game events.
+
+## Controls and Campus Relay
+
+Equip Arc 9 and tap Aim or hold right mouse for a 6× scope. Pause and choose **Edit controls & sensitivity** to move or resize a button or a group. Drag the panel header to uncover a button. Save separate portrait and landscape arrangements. Set horizontal and vertical swipe and gyro sensitivity independently. Motion input requires a compatible device and browser permission.
+
+Settings stay on this device. In Profile, **Send this layout to creator** sends one voluntary snapshot of button locations, sizes, screen dimensions and preferences through Cloudflare. The feedback service keeps up to 1,000 submissions and excludes player names, IP addresses and game history from the report. The service uses the connection address for rate limiting.
+
+In a room, slide into the gold ring, drive or ride through cyan, and fly over violet. Each leg gives active players a reward. Tap the relay prompt to hide or reveal it. The public game includes three original noncombat guides.
