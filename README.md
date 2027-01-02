@@ -1,6 +1,6 @@
 # DU Campus Arena
 
-[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=9) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
+[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=10) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
 
 ## Play with friends
 
@@ -44,3 +44,20 @@ Settings stay on this device. In Profile, **Send this layout to creator** sends 
 In a room, slide into the gold ring, drive or ride through cyan, and fly over violet. Each leg gives active players a reward. Tap the relay prompt to hide or reveal it. The public game includes four original noncombat guides.
 
 Meet guides at the cricket ground, library, main gate and Palm avenue. Approach on foot and tap the prompt or press H. Room hosts synchronize reactions to cars, bikes, low-flying birds and shots. Guides recover and award no combat points.
+
+## Carrier Fall · Campus Sweep
+
+Choose Story for clear weather, Tsunami for the flood or Hurricane for the moving eye. Tap Campus Sweep to start at the main gate. Beacon Defence is still the short cricket-field challenge.
+
+* Jump or skip the flight. Pick a landing in the gate circle on the map. Clear the sentries and hold each mint relay for three seconds. Follow the path from the gate to the bus court, library, residences and cricket ground.
+* Tap Kit or press T. Light every cell to earn one automatic revival, 90 seconds of flight, a four-second time shift, scope jump and paired portals. Use G or the on-screen cast button. Aim for a flat roof or ground. Place two portals and approach from the lit side. Clear the tool in Kit to restore normal actions.
+* Hold forward and look up or down to fly or swim. Sprint spends swim energy. Glide to recharge. Collect turquoise rings and use Pulse near enemies. You can also use your regular weapons. In a storm, stay near the active relay.
+* For the secret encounter, investigate the violet signal near the library. The monster effects setting is off by default. Pause to adjust it or the music. Move out of red rings in the final fight.
+* V slides, Y uses collected flame fuel. Equip Arc 9 and aim to scope while flying.
+
+## Room games
+
+* Blackout needs three to eight friends. Keepers link five pads in sequence with G. The Shade can jam with J. Discuss over your own voice call. T opens a vote after the initial cooldown. Vote by player order with 1–8 or tap a name. G skips a vote. Ties continue the round. A wrong ejection or a timeout gives the Shade the win.
+* Fuse Rush needs two to eight. Tap Toss or press G. Bounce, impact and anchor charges rotate every thirty seconds. First to five opponent tags wins.
+* In Teams and Free for all, T slows the room for four seconds with a shared cooldown. Earn a drone strike every three tags and press K to call it on the nearest opponent. Everyone can dodge the marked zone.
+* Weather, the hidden encounter, the kit and the carrier campaign are single-player. Multiplayer rooms use the cricket arena.
