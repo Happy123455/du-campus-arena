@@ -1,6 +1,6 @@
 # DU Campus Arena
 
-[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=10) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
+[Play in a browser](https://happy123455.github.io/du-campus-arena/play/?rooms=11) or save index.html and open it locally. This game-only edition uses a stylized campus, with original bots and simulated movement.
 
 ## Play with friends
 
@@ -22,7 +22,7 @@ This sends player aliases and game traffic through a third-party relay. Only the
 
 ## Controls
 
-Tap the fullscreen icon on the mission screen or in Pause. On desktop press L. J swings the sword, G throws a bomb and T fires the flamethrower.
+Tap the fullscreen icon on the mission screen or in Pause. On desktop press L. J swings the sword, G throws a bomb and Y fires the flamethrower.
 
 On touch screens, move or steer and accelerate with the left stick. Swipe on open space to look and aim. Hold forward and drag to steer on foot. Hold the fire button and drag to shoot while aiming. Use Sword at close range, Bomb to throw and hold Fuel to use the flamethrower. Collect purple bombs and orange fuel. Change weapons on the right, travel modes on the left and view with 1P/3P. The round radar opens the map.
 
@@ -47,7 +47,7 @@ Meet guides at the cricket ground, library, main gate and Palm avenue. Approach 
 
 ## Carrier Fall · Campus Sweep
 
-Choose Story for clear weather, Tsunami for the flood or Hurricane for the moving eye. Tap Campus Sweep to start at the main gate. Beacon Defence is still the short cricket-field challenge.
+Choose Story for standard weather, Tsunami for the flood or Hurricane for the moving eye. Tap Campus Sweep to start at the main gate. Beacon Defence is still the short cricket-field challenge.
 
 * Jump or skip the flight. Pick a landing in the gate circle on the map. Clear the sentries and hold each mint relay for three seconds. Follow the path from the gate to the bus court, library, residences and cricket ground.
 * Tap Kit or press T. Light every cell to earn one automatic revival, 90 seconds of flight, a four-second time shift, scope jump and paired portals. Use G or the on-screen cast button. Aim for a flat roof or ground. Place two portals and approach from the lit side. Clear the tool in Kit to restore normal actions.
@@ -60,4 +60,29 @@ Choose Story for clear weather, Tsunami for the flood or Hurricane for the movin
 * Blackout needs three to eight friends. Keepers link five pads in sequence with G. The Shade can jam with J. Discuss over your own voice call. T opens a vote after the initial cooldown. Vote by player order with 1–8 or tap a name. G skips a vote. Ties continue the round. A wrong ejection or a timeout gives the Shade the win.
 * Fuse Rush needs two to eight. Tap Toss or press G. Bounce, impact and anchor charges rotate every thirty seconds. First to five opponent tags wins.
 * In Teams and Free for all, T slows the room for four seconds with a shared cooldown. Earn a drone strike every three tags and press K to call it on the nearest opponent. Everyone can dodge the marked zone.
-* Weather, the hidden encounter, the kit and the carrier campaign are single-player. Multiplayer rooms use the cricket arena.
+* Weather, the hidden encounter, the kit and the carrier campaign are single-player. Combat rooms use the cricket arena.
+
+## Open Series 3.1
+
+Open Racing & Uttarayan. Pick an event and play against four computer rivals or choose Play with friends, create a room and share the QR inside it. The general game QR opens the menu. The QR inside a room includes its invitation. Each person should open the latest version.
+
+GT and Moto follow two laps of a 1.71 km purpose-built circuit around campus. The course assists your heading. Steer with the left thumb and slide the right thumb up to accelerate or down to brake. On a keyboard use WASD or arrows. The Line button toggles the recommended path. Green means the current speed fits the corner. Yellow suggests easing off and red means brake.
+
+Follow a rival closely to recharge more quickly. Boost or Space spends a full charge for two seconds of speed and protection. Pulse or F slows nearby rivals within 19 m for a short time. The pulse has a 10-second cooldown. View or C changes camera. Tap the map or press M to enlarge it.
+
+In Eagle Run, the left thumb banks and changes height. Use the arrows on a keyboard and hold W for extra speed. Steer through the next mint ring and dodge rotating red blades. Missing a gate adds three seconds to your result. There are 24 gates. Boost and Pulse work in the air.
+
+In Uttarayan and Sky Sprint, select Patang, Dart or Broad wing, then tissue, ripstop or film. The choice is saved on this browser. In a shared room everyone chooses their own. View cycles between chase, looking down from the kite and looking up from the field.
+
+* Left thumb down pulls the line. Up loosens it. Move sideways to turn. Keyboard S pulls, W loosens and A/D steer.
+* Right thumb up pays out line and down reels in. Use the up and down arrows on a keyboard. Release either thumb to return that control to neutral.
+* Try paying out line while pulling with your other hand. Watch the tension and height. Use slack to turn, then pull to stabilise. The coloured strings, map and height list identify competing kites.
+* Sky Sprint ends when one player holds 80 m for two seconds or the 90-second round expires. In Uttarayan, cross a rival's line, wait for CUT and pull sharply. Cut kites relaunch after three seconds. Height plus 15 m per cut determines the winner. A cut kite still waiting for launch scores zero.
+
+## Blockworks and Snow
+
+Blockworks is a solo playground with three new towers. Aim and tap Rocket (X) or Place (Z). Timers (N) opens the editor. Add up to six markers. Choose a delay from 1 to 20 seconds and tap Set next to an existing timer to change it. Start or pause them independently, or use Run all. Restart restores the scene.
+
+In Campus Sweep, pause and select Voxels to enable the same tools on the main building groups. This setting is saved locally. Turning it off restores the originals. The blocks are fictional game geometry. They do not describe real construction or predict real damage.
+
+Select Snow, then Campus Sweep. Look for a glowing ring where the next ice bolt will grow. Shoot the cyan base, then dodge sideways. A falling bolt can break nearby benches or cost 32 health. Normal story weather also includes occasional thunder and flashes. Reduced motion on your device suppresses the screen flash. Weather and destruction are solo features.
